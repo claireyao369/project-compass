@@ -128,9 +128,3 @@ How can an automated component separation pipeline—using Machine Learning for 
 *   Evaluate if the structure growth index ($\gamma$) deviates from 0.55 for Pillar 2.
 *   Reading the final values, we mathematically determine if Einstein's theories are right, and discover how powerful Cosmic Inflation is.
 
----
-
-### The Grande Finale
-
-#### **Phase 7: Paper Writing and Conclusion**
-*   Write a formal scientific paper, conclude the GitHub repository, and make presentable outreach for presentations.
