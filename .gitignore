@@ -1,3 +1,32 @@
 data/
 models/
 __pycache__/
+
+# HPC computational assets
+dataset/
+checkpoints/
+compass_env/
+venv/
+.venv/
+
+# Model weights and generated data
+*.pth
+*.pt
+*.fits
+*.npy
+*.npz
+
+# Computational logs
+*.log
+*.err
+*.out
+
+# Python temporary files
+*.pyc
+__pycache__/
+
+# Credentials and environment settings
+.env
+.env.*
+*.pem
+*.key
